@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/openSUSE/obs_deploy.git
-  revision: e15ad0f9c0ef70d673693bcaf72141916c1e8f76
+  revision: 9742aa4a91539f85da63d9d2c7756466a288d060
   specs:
     obs_deploy (0.4.1)
       cheetah
